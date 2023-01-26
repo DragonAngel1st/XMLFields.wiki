@@ -9,5 +9,5 @@ Welcome to the XMLFields wiki!
 ## description : String
 ### A short description if required on the type of xml field created
 
-## subFields : vector<baseXMLField>
+## subFields : vector\<baseXMLField\>
 ### A container for the XML sub fields. The sub fields are 
